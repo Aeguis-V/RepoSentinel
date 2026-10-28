@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "tool": "RepoSentinel-static-mvp",
+  "mode": "static_only",
+  "root_name": "Test Enviornment",
+  "file_count": 1,
+  "total_bytes": 10845224,
+  "files": [
+    {
+      "path": "ponytail-main.zip",
+      "bytes": 10845224,
+      "sha256": "f3b63282fee81a66d2cb3a9f51c9eed9da6e35db814db749ae6df8fd4f30366b",
+      "text_candidate": false
+    }
+  ],
+  "findings": [],
+  "limitations": [
+    "Static inspection cannot prove that a repository is safe.",
+    "No repository code, hooks, package managers, or MCP servers were executed.",
+    "Binary files are inventoried but not behaviorally analyzed."
+  ]
+}
+

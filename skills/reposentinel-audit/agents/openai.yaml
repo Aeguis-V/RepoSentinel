@@ -1,0 +1,7 @@
+interface:
+  display_name: "RepoSentinel Audit"
+  short_description: "Safely audit repos, skills, and MCP servers"
+  default_prompt: "Use $reposentinel-audit to statically audit this repository and produce an evidence-based security report."
+policy:
+  allow_implicit_invocation: true
+

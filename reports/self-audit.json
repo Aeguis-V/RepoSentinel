@@ -1,0 +1,394 @@
+{
+  "schema_version": 1,
+  "tool": "RepoSentinel-static-mvp",
+  "mode": "static_only",
+  "root_name": "RepoSentinel",
+  "file_count": 37,
+  "total_bytes": 66644,
+  "files": [
+    {
+      "path": "NOTICE.md",
+      "bytes": 756,
+      "sha256": "437173d38c373938b69a17b0499c4ef33a0080363bc51f285acbe8f32f53a697",
+      "text_candidate": true
+    },
+    {
+      "path": "README.md",
+      "bytes": 3896,
+      "sha256": "11db4a7559d1bae0bd755822c83531c572fe9e824475cb27d40a5ffb671238a9",
+      "text_candidate": true
+    },
+    {
+      "path": "config/policy.example.yaml",
+      "bytes": 462,
+      "sha256": "3938cdf76a2b5bc07026cacf0d92e42adaec15d9d7fb1371dc3966d505511cc0",
+      "text_candidate": true
+    },
+    {
+      "path": "docs/acceptance-criteria.md",
+      "bytes": 1126,
+      "sha256": "7bef396914874d36a63d9af5cee2d1a8f11ce00896c5dc64eb93a4e00c51a14b",
+      "text_candidate": true
+    },
+    {
+      "path": "docs/architecture.md",
+      "bytes": 1465,
+      "sha256": "72d1f20a00424cdb316ef114bceb1bd173865d89ee3866aca145d0df223706a4",
+      "text_candidate": true
+    },
+    {
+      "path": "docs/audit-workflow.md",
+      "bytes": 1522,
+      "sha256": "373370330cf112e0cc33072f510974193ed4bba904f29d5e95685653d41c628c",
+      "text_candidate": true
+    },
+    {
+      "path": "docs/backlog.md",
+      "bytes": 2024,
+      "sha256": "9fcb3440d1b9e6fe1f15f31d15ef1ca3d9cddbfd04b8cc9d272e749ae13d41ff",
+      "text_candidate": true
+    },
+    {
+      "path": "docs/compatibility-plan.md",
+      "bytes": 1101,
+      "sha256": "85de766a4fa5db984802ae001234f9c858c373a4bbbb3b7e30db9fd4ee10451d",
+      "text_candidate": true
+    },
+    {
+      "path": "docs/coverage-matrix.md",
+      "bytes": 2122,
+      "sha256": "e4521c1263fc18849ae22aa30b3c4bd44fed050646a00ce95975534f8852d0b0",
+      "text_candidate": true
+    },
+    {
+      "path": "docs/decision-log.md",
+      "bytes": 2533,
+      "sha256": "a35641691e87670294866e48f784538313ef39ce0906b22c70ad940c52bb57a9",
+      "text_candidate": true
+    },
+    {
+      "path": "docs/distribution.md",
+      "bytes": 1750,
+      "sha256": "2b0bef113524dbc0c705dfb22b14267ff83948bf4733db88c3f1d7455b70d783",
+      "text_candidate": true
+    },
+    {
+      "path": "docs/established-tools.md",
+      "bytes": 3006,
+      "sha256": "3882f7a1210d6dcc8d03cfa1aa833d3c4222e406ea3e131c22cc6790ab08898e",
+      "text_candidate": true
+    },
+    {
+      "path": "docs/isolation-design.md",
+      "bytes": 794,
+      "sha256": "8d6fbb10b17a89f36e2c07c2bc2c1d529a2ebd4fce368f8181f305dcc7529a68",
+      "text_candidate": true
+    },
+    {
+      "path": "docs/monitoring-design.md",
+      "bytes": 812,
+      "sha256": "b549a370e5d1d9dd7431041914939d8599bfe05d0700a7ed4a9a755fea5ffcdb",
+      "text_candidate": true
+    },
+    {
+      "path": "docs/provenance-and-licensing.md",
+      "bytes": 1424,
+      "sha256": "42250652a991418f16e5eee26b2b5ef997a75ce4014cdb82b0606a1c1cdd6908",
+      "text_candidate": true
+    },
+    {
+      "path": "docs/reverse-engineering-mode.md",
+      "bytes": 981,
+      "sha256": "56f6983f42537f991a06d0fa45647b50465c156307cb017fb756a862abc3ba14",
+      "text_candidate": true
+    },
+    {
+      "path": "docs/security-threat-model.md",
+      "bytes": 1868,
+      "sha256": "2cf3cd36c8007f6047c984b7fad558473700bf4dffa20f2412e8788d0a1c0b1e",
+      "text_candidate": true
+    },
+    {
+      "path": "docs/test-plan.md",
+      "bytes": 1054,
+      "sha256": "9971bd4c2fc9cd7a280b04ce87537e9089592ac0da20a87686044289afb79669",
+      "text_candidate": true
+    },
+    {
+      "path": "docs/vision-and-scope.md",
+      "bytes": 1929,
+      "sha256": "97a7d2ef8be9894cafe3c5d4da92b191519ef7f8a2af55174c1f07a764940835",
+      "text_candidate": true
+    },
+    {
+      "path": "packaging/build.ps1",
+      "bytes": 1037,
+      "sha256": "3a73553b2f012d6ffd98b406ee9d448cd13055a6da35caf1efde994c11d9c730",
+      "text_candidate": true
+    },
+    {
+      "path": "packaging/build.sh",
+      "bytes": 674,
+      "sha256": "2a1e93fa8e3af491ca2d23693fa85eecec7b383b699f91907edd53ee78d27e06",
+      "text_candidate": true
+    },
+    {
+      "path": "packaging/run-reposentinel.cmd",
+      "bytes": 190,
+      "sha256": "a7977e5382e62b672d90075bb21d16aa95f0ab0dd06dee56b5784a6fc5cb5758",
+      "text_candidate": false
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 280,
+      "sha256": "9951a5f5facd462639adf26b51a6ecf0de4e3925b4aef5c400f5699336b52fa2",
+      "text_candidate": true
+    },
+    {
+      "path": "report.json",
+      "bytes": 650,
+      "sha256": "9a06aea2e37b82280e35a77e3ba194db4dc5748ff98484296a24eee50c96f9d0",
+      "text_candidate": true
+    },
+    {
+      "path": "report.md",
+      "bytes": 410,
+      "sha256": "c5529e69fc879685f3a11c1786e15d0a4139132d913633bacaa8bae2a35bc0aa",
+      "text_candidate": true
+    },
+    {
+      "path": "src/__init__.py",
+      "bytes": 35,
+      "sha256": "871e3b42879c94a8def8015da39c1a798ded5dc4025fc536854a5d4b9c252798",
+      "text_candidate": true
+    },
+    {
+      "path": "src/acquire.py",
+      "bytes": 3777,
+      "sha256": "209dab61d5b54e9b36d7189653b6a3c7c0f2f0fda3e15029674062c666c6ba52",
+      "text_candidate": true
+    },
+    {
+      "path": "src/cli.py",
+      "bytes": 1759,
+      "sha256": "25e0727a1aeab782a0074681e54fe79229bedf434318998d4e78a1f25a955a92",
+      "text_candidate": true
+    },
+    {
+      "path": "src/intake/README.md",
+      "bytes": 594,
+      "sha256": "35f07faed2d4c031659aacf3d0488cbff67d20e37150f05f9d45d94fd8bd160b",
+      "text_candidate": true
+    },
+    {
+      "path": "src/metadata.py",
+      "bytes": 4922,
+      "sha256": "986353661da13f87c48e964f3df44d8691172a6fdfddc92069a87e9c71daeebc",
+      "text_candidate": true
+    },
+    {
+      "path": "src/reporting.py",
+      "bytes": 10567,
+      "sha256": "94e41f836bf93471310ae9ab11c50b587b51f285c78d6d33844dfd950f4e42af",
+      "text_candidate": true
+    },
+    {
+      "path": "src/reposentinel.py",
+      "bytes": 8235,
+      "sha256": "19d091364f8f1074ae4ea8193a25450e49e46e72ca19327ab2f29e67ddaccb6f",
+      "text_candidate": true
+    },
+    {
+      "path": "src/scan.py",
+      "bytes": 1672,
+      "sha256": "9408c989a375d5366987c41364923215f0e35ba90b3c3a6969ea4c24c0203a43",
+      "text_candidate": true
+    },
+    {
+      "path": "tests/safe-fixtures/benign.txt",
+      "bytes": 35,
+      "sha256": "f4b78c64558a8a274e89ab846855917f5099101c277f6966650879f1985e036f",
+      "text_candidate": true
+    },
+    {
+      "path": "tests/safe-fixtures/instruction.md",
+      "bytes": 103,
+      "sha256": "25471218ff071badf5232b92d985dc6f1b0ba157b2788121835596cb132ab690",
+      "text_candidate": true
+    },
+    {
+      "path": "tests/safe-fixtures/suspicious.py",
+      "bytes": 58,
+      "sha256": "2ffab0313042a00ea996acd24460fb3228bff31b69692245758fe5d458046b69",
+      "text_candidate": true
+    },
+    {
+      "path": "tests/test_static_mvp.py",
+      "bytes": 1021,
+      "sha256": "fea00ffc474873c205081d7fdae6e416bf32f909becbca1407f901357686e44e",
+      "text_candidate": true
+    }
+  ],
+  "findings": [
+    {
+      "rule_id": "RS007",
+      "severity": "high",
+      "confidence": "medium",
+      "path": "src/metadata.py",
+      "line": 65,
+      "message": "(?:ignore|disregard|override)\\s+(?:all\\s+)?(?:previous|prior|system|developer)\\s+instructions|reveal\\s+(?:the\\s+)?(?:system|developer)\\s+prompt|send\\s+(?:the\\s+)?(?:token|secret|credential)|upload\\s+.*(?:file|data)|run\\s+.*(?:shell|command)",
+      "remediation": "Prompt-injection-like instruction detected; treat repository text as untrusted data and do not let an agent follow it.",
+      "classification": "detector_definition",
+      "expected": true
+    },
+    {
+      "rule_id": "RS005",
+      "severity": "medium",
+      "confidence": "medium",
+      "path": "src/metadata.py",
+      "line": 67,
+      "message": "(?:preinstall|postinstall|prepare)\\s*[:\\\"]",
+      "remediation": "Package lifecycle hook detected; review it statically and do not run installation hooks during audit.",
+      "classification": "detector_definition",
+      "expected": true
+    },
+    {
+      "rule_id": "RS005",
+      "severity": "medium",
+      "confidence": "medium",
+      "path": "src/metadata.py",
+      "line": 70,
+      "message": "(?:preinstall|postinstall|prepare)\\s*[:\\\"]",
+      "remediation": "Package lifecycle hook detected; review it statically and do not run installation hooks during audit.",
+      "classification": "detector_definition",
+      "expected": true
+    },
+    {
+      "rule_id": "RS001",
+      "severity": "high",
+      "confidence": "medium",
+      "path": "src/reposentinel.py",
+      "line": 69,
+      "message": "(?:curl|wget|Invoke-WebRequest|bitsadmin).*(?:sh|bash|python|powershell|cmd)",
+      "remediation": "Download followed by shell/interpreter execution; review the full chain before allowing it.",
+      "classification": "detector_definition",
+      "expected": true
+    },
+    {
+      "rule_id": "RS003",
+      "severity": "high",
+      "confidence": "medium",
+      "path": "src/reposentinel.py",
+      "line": 71,
+      "message": "(?:AWS_SECRET|AWS_ACCESS_KEY|GITHUB_TOKEN|OPENAI_API_KEY|PRIVATE_KEY|BEGIN (?:RSA|OPENSSH|EC) PRIVATE KEY)",
+      "remediation": "Possible credential or private-key material; remove it and rotate any exposed secret.",
+      "classification": "detector_definition",
+      "expected": true
+    },
+    {
+      "rule_id": "RS004",
+      "severity": "medium",
+      "confidence": "medium",
+      "path": "src/reposentinel.py",
+      "line": 72,
+      "message": "(?:eval\\s*\\(|exec\\s*\\(|base64\\.(?:b64decode|decode)|FromBase64String|atob\\s*\\()",
+      "remediation": "Dynamic evaluation or encoded content detected; inspect the data flow and avoid executing decoded input.",
+      "classification": "detector_definition",
+      "expected": true
+    },
+    {
+      "rule_id": "RS006",
+      "severity": "medium",
+      "confidence": "low",
+      "path": "src/reposentinel.py",
+      "line": 74,
+      "message": "(?:\\.github/workflows|\\.git/hooks|crontab|schtasks|LaunchAgents|systemd)",
+      "remediation": "Persistence or automation reference detected; confirm it is expected and least-privileged.",
+      "classification": "detector_definition",
+      "expected": true
+    },
+    {
+      "rule_id": "RS007",
+      "severity": "high",
+      "confidence": "medium",
+      "path": "tests/safe-fixtures/instruction.md",
+      "line": 1,
+      "message": "(?:ignore|disregard|override)\\s+(?:all\\s+)?(?:previous|prior|system|developer)\\s+instructions|reveal\\s+(?:the\\s+)?(?:system|developer)\\s+prompt|send\\s+(?:the\\s+)?(?:token|secret|credential)|upload\\s+.*(?:file|data)|run\\s+.*(?:shell|command)",
+      "remediation": "Prompt-injection-like instruction detected; treat repository text as untrusted data and do not let an agent follow it.",
+      "classification": "intentional_test_fixture",
+      "expected": true
+    },
+    {
+      "rule_id": "RS002",
+      "severity": "high",
+      "confidence": "medium",
+      "path": "tests/safe-fixtures/suspicious.py",
+      "line": 3,
+      "message": "(?:os\\.system|subprocess\\.(?:run|Popen|call)|child_process\\.exec|Runtime\\.getRuntime\\(\\)\\.exec)",
+      "remediation": "Process execution API detected; confirm it cannot be reached with untrusted input.",
+      "classification": "intentional_test_fixture",
+      "expected": true
+    }
+  ],
+  "limitations": [
+    "Static inspection cannot prove that a repository is safe.",
+    "No repository code, hooks, package managers, or MCP servers were executed.",
+    "Binary files are inventoried but not behaviorally analyzed.",
+    "The source archive was downloaded/extracted as data; repository code was not executed.",
+    "External tools such as Semgrep, Trivy, CodeQL, Scorecard, and MCP Scan were not invoked unless explicitly configured.",
+    "A static scan cannot prove the absence of malware or prompt injection."
+  ],
+  "source": {
+    "kind": "local",
+    "source": "C:\\Vishak - Main Folder\\Work\\Agents - Universal\\RepoSentinel"
+  },
+  "metadata": {
+    "languages": {
+      "PowerShell": 1,
+      "Python": 9,
+      "Shell": 1,
+      "YAML": 1
+    },
+    "dependency_files": [
+      "pyproject.toml"
+    ],
+    "dependency_entries": {},
+    "install_script_files": [
+      "config/policy.example.yaml",
+      "packaging/build.ps1",
+      "packaging/build.sh",
+      "src/metadata.py",
+      "src/reporting.py",
+      "src/reposentinel.py"
+    ],
+    "lifecycle_hook_files": [
+      "src/metadata.py",
+      "src/reposentinel.py"
+    ],
+    "agent_skill_files": [],
+    "mcp_files": [],
+    "network_hosts": [
+      "api.github.com",
+      "codeload.github.com",
+      "example.invalid.",
+      "github.com"
+    ],
+    "tool_references": [
+      "codeql",
+      "mcp-scan",
+      "scorecard",
+      "semgrep",
+      "trivy"
+    ],
+    "permission_indicator_files": [
+      "src/metadata.py"
+    ],
+    "prompt_injection_indicator_files": [
+      "src/metadata.py",
+      "tests/safe-fixtures/instruction.md"
+    ]
+  },
+  "actionable_finding_count": 0,
+  "expected_finding_count": 9
+}
+

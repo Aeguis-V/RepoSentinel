@@ -1,0 +1,19 @@
+# Illustrative policy shape. This is documentation, not an instruction to execute.
+schema_version: 1
+mode: static_only
+network: deny
+follow_symlinks: false
+max_file_bytes: 10485760
+max_total_bytes: 1073741824
+redact_secrets: true
+run_repository_code: false
+install_dependencies: false
+connect_mcp: false
+dynamic_analysis:
+  enabled: false
+  require_explicit_approval: true
+  require_disposable_worker: true
+advisories:
+  enabled: false
+  allowlisted_sources: []
+
