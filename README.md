@@ -44,6 +44,28 @@ This project does not deploy, install unknown packages, invoke repository build/
 
 ## Safe MVP usage
 
+There are two ways to use RepoSentinel:
+
+1. **As a normal command-line scanner.** This is the universal fallback and works from a terminal.
+2. **As a shareable agent skill.** After the skill is installed in an AI tool that supports Agent Skills, ask the agent to use `reposentinel-audit`. The agent can run the scanner internally, so the user does not need to type Python or PowerShell commands.
+
+The GitHub repository is the source for the project; storing it on GitHub does not automatically install the skill. Each AI tool has its own installation method. In Codex, the skill is intended to be invoked as:
+
+```text
+$reposentinel-audit https://github.com/OWNER/REPOSITORY
+```
+
+You can also write:
+
+```text
+Use RepoSentinel to audit this GitHub repository:
+https://github.com/OWNER/REPOSITORY
+```
+
+`$reposentinel-audit` is the Codex-style skill invocation. A `/reposentinel-audit` slash command is not guaranteed because slash-command support is specific to the host application. In Claude Code, Gemini, Cursor, Grok, or another agent, install the skill using that tool's skill/plugin mechanism and use its normal skill invocation style.
+
+The skill still needs a host with file access, network access for public-source acquisition, and a safe way to run the scanner. If the host cannot run local tools, it must use a compatible hosted or MCP-backed scanner; the skill itself is the workflow instructions, not a replacement for the scanner runtime.
+
 From the project root:
 
 ```text
